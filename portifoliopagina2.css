@@ -1,0 +1,164 @@
+html, body {
+    background: 
+      linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+      url('https://xboxwire.thesourcemediaassets.com/sites/8/2023/12/1.-Cyberpunk2077_Ultimate_Edition_PC_Time_To_Get_To_Work-3a95349c1a1cb3637e93.jpg') no-repeat center center fixed;
+    background-size: cover;
+font-family: 'Courier New', Courier, monospace; 
+   margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    color: #00ffff;
+}
+
+/* Fonte cyberpunk */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+
+.titulo_principal {
+    background-color: black;
+    color: #ff00ff;
+    text-align: center;
+    padding: 40px;
+    margin: 0px;
+    border: 2px solid #ff00ff;
+    text-shadow: 0 0 8px #ff00ff;
+}
+
+
+.para_onde_ir ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+}
+
+.para_onde_ir a {
+    color: #00ffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #00ffff;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.para_onde_ir a:hover {
+    color: #ff00ff;
+    border-color: #ff00ff;
+    text-shadow: 0 0 5px #ff00ff;
+}
+
+
+main {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 20px;
+   padding: 40px 20px;
+}
+
+.retangulo {
+    border: 2px solid #ff00ff;
+    border-radius: 15px;
+    width: 250px;
+    height: auto;
+    padding: 15px;
+    background: rgba(0,0,0,0.6); /* semi-transparente */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.retangulo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px #ffffff, 0 0 30px #ffffff;
+}
+
+/* Texto dentro das caixinhas */
+.enunciado {
+    color: #00ffff;
+    text-shadow: 0 0 5px #00ffff;
+    margin-bottom: 10px;
+}
+
+/* Inputs */
+input {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #00ffff;
+    background-color: rgba(0,0,0,0.5);
+    color: #00ffff;
+    outline: none;
+}
+
+input::placeholder {
+    color: #00ffff;
+}
+
+/* Botões */
+button {
+    padding: 8px 15px;
+    margin-top: 10px;
+    border: 2px solid #00ffff;
+    border-radius: 10px;
+    background-color: rgba(0,0,0,0.5);
+    color: #00ffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    border-color: #ff00ff;
+    color: #ff00ff;
+
+}
+
+/* Animações */
+@keyframes fadeSlideIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@media(max-width: 768px){
+    .retangulo {
+        width: 90%;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    main {
+        gap: 15px;
+    }
+
+    .para_onde_ir ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+footer {
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 0.5s;
+    text-align: center;
+    padding: 20px;
+    color: #00ffff;
+    background-color: #111;
+    border-top: 2px solid #ff00ff;
+    text-shadow: 0 0 5px #00ffff;
+}
